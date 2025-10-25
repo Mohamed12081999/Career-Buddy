@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CareerBuddy | AI ATS Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <h1>CareerBuddy AI ATS Tracker</h1>
+    <p class="subtitle">Upload your resume and get full ATS analysis</p>
+
+    <input type="file" id="resumeUpload" accept=".pdf,.docx,.txt" />
+    <button id="analyzeBtn">Analyze Resume</button>
+
+    <div id="output"></div>
+
+    <footer>CareerBuddy © 2025 — Your AI-powered Career Assistant</footer>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.10.377/pdf.min.js"></script>
+  <script src="https://unpkg.com/mammoth@1.4.17/mammoth.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
